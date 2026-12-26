@@ -1,0 +1,5 @@
+CNS/ATM FLIGHT CALIBRATION CERTIFICATE
+Aerodrome: Netaji Subhas Chandra Bose International Airport (VECC)
+Facility: ILS-19L / Glide Path / DME
+Result: PASSED ALL TOLERANCES (Alignment +0.02 DDM, GP 3.00 deg)
+Approved via eOffice Memorandum EOF-2026-CCU-7012.

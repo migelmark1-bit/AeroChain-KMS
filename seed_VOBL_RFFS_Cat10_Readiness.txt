@@ -1,0 +1,6 @@
+RFFS CATEGORY 10 READINESS VERIFICATION
+Aerodrome: Kempegowda International Airport (VOBL)
+Project: LIC-BLR-2026-03
+Threshold Response Time: 2m 24s (ICAO Annex 14 max 3m 00s — COMPLIANT)
+Water Reserve: 54,000 L | AFFF Foam Concentrate: 7,200 L
+Linked Lab Cert: SCAN-OCR-BLR-4091 | SAP Asset: SAP-AST-2026-6031

@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AeroChain KMS — Airport Licensing Blockchain Knowledge Management</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <!-- LOGIN VIEW -->
+  <div id="login-view" class="login-shell">
+    <div class="login-hero">
+      <div class="brand-row">
+        <div class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M12 2 4 6v6c0 5.5 3.4 9.6 8 10 4.6-.4 8-4.5 8-10V6l-8-4Z"/>
+            <path d="m9 12 2 2 4-4"/>
+          </svg>
+        </div>
+        <div>
+          <div class="brand-name">AeroChain KMS</div>
+          <div class="brand-sub">Airport Licensing · Blockchain Knowledge System</div>
+        </div>
+      </div>
+
+      <h1>Unified, tamper-evident knowledge retrieval for airport licensing.</h1>
+      <p class="hero-copy">
+        Consolidate critical project records from <strong>SAP ERP</strong>, <strong>E-mail</strong>,
+        <strong>E-office</strong>, <strong>Scan Documents</strong>, and <strong>Legacy Databases</strong>
+        under a permissioned SHA-256 blockchain ledger—ready for instant recall in the hour of need.
+      </p>
+
+      <div class="hero-pillars">
+        <div class="pillar-card">
+          <span class="pillar-dot p-blue"></span>
+          <div>
+            <strong>5-Source Auto-Linking</strong>
+            <small>Weighted matching links enterprise feeds to licensing projects</small>
+          </div>
+        </div>
+        <div class="pillar-card">
+          <span class="pillar-dot p-emerald"></span>
+          <div>
+            <strong>Immutable Hash-Chain Ledger</strong>
+            <small>Merkle root, PoW nonce &amp; authority signature on every event</small>
+          </div>
+        </div>
+        <div class="pillar-card">
+          <span class="pillar-dot p-amber"></span>
+          <div>
+            <strong>Multi-Stage Approvals &amp; Suggestions</strong>
+            <small>RBAC workflow from airport officers to executive director</small>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="login-panel">
+      <div class="login-card">
+        <h2>Sign in to Command Center</h2>
+        <p class="muted">Use your authority credentials or choose a quick demo persona below.</p>
+
+        <form id="login-form" class="form-stack">
+          <label>
+            <span>Username</span>
+            <input type="text" id="login-username" placeholder="e.g. director.hq" required autocomplete="username" />
+          </label>
+          <label>
+            <span>Password</span>
+            <input type="password" id="login-password" placeholder="Enter password" required autocomplete="current-password" />
+          </label>
+          <div id="login-error" class="form-error hidden"></div>
+          <button type="submit" class="btn btn-primary btn-block" id="login-submit">Sign In Securely</button>
+        </form>
+
+        <div class="divider"><span>Quick Demo Personas</span></div>
+        <div id="demo-accounts-list" class="demo-grid"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MAIN APP SHELL -->
+  <div id="app-shell" class="app-shell hidden">
+    <aside class="sidebar">
+      <div class="sidebar-brand">
+        <div class="brand-mark sm" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M12 2 4 6v6c0 5.5 3.4 9.6 8 10 4.6-.4 8-4.5 8-10V6l-8-4Z"/>
+            <path d="m9 12 2 2 4-4"/>
+          </svg>
+        </div>
+        <div>
+          <div class="brand-name sm">AeroChain KMS</div>
+          <div class="brand-sub sm">Licensing Portal</div>
+        </div>
+      </div>
+
+      <nav class="sidebar-nav" id="sidebar-nav">
+        <button class="nav-item active" data-view="dashboard">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
+          <span>Monitoring Dashboard</span>
+        </button>
+        <button class="nav-item" data-view="search">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          <span>Hour-of-Need Search</span>
+          <kbd>Ctrl K</kbd>
+        </button>
+        <button class="nav-item" data-view="projects">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M3 7a2 2 0 0 1 2-2h5l2 2h7a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7Z"/></svg>
+          <span>Licensing Projects</span>
+        </button>
+        <button class="nav-item" data-view="uploads">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M12 16V4m0 0-4 4m4-4 4 4"/><path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg>
+          <span>Officer Uploads</span>
+        </button>
+        <button class="nav-item" data-view="approvals">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+          <span>Approval Workflow</span>
+          <span class="nav-badge hidden" id="nav-approval-badge">0</span>
+        </button>
+        <button class="nav-item" data-view="sources">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v6c0 1.66 4.03 3 9 3s9-1.34 9-3V5"/><path d="M3 11v6c0 1.66 4.03 3 9 3s9-1.34 9-3v-6"/></svg>
+          <span>Data Sources Pool</span>
+        </button>
+        <button class="nav-item" data-view="suggestions">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+          <span>Suggestions Hub</span>
+        </button>
+        <button class="nav-item" data-view="blockchain">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="3" y="3" width="6" height="6" rx="1"/><rect x="15" y="3" width="6" height="6" rx="1"/><rect x="9" y="15" width="6" height="6" rx="1"/><path d="M9 6h6M6 9v3l3 3M18 9v3l-3 3"/></svg>
+          <span>Blockchain Ledger</span>
+        </button>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="chain-widget" id="sidebar-chain-btn" title="Click to verify blockchain integrity">
+          <span class="pulse-dot" id="sidebar-chain-dot"></span>
+          <div>
+            <div class="cw-title" id="sidebar-chain-label">Chain Verified</div>
+            <div class="cw-sub" id="sidebar-chain-height">Loading…</div>
+          </div>
+        </div>
+        <button class="btn btn-ghost btn-sm btn-block" id="logout-btn">Sign Out</button>
+      </div>
+    </aside>
+
+    <div class="main-area">
+      <header class="topbar">
+        <div>
+          <h1 id="page-title">Monitoring Dashboard</h1>
+          <div id="page-subtitle" class="topbar-sub">Centralized overview across airports, data sources &amp; blockchain proofs</div>
+        </div>
+        <div class="topbar-actions">
+          <button class="btn btn-outline btn-sm" id="quick-search-btn">
+            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+            Search Sources
+          </button>
+          <div class="notif-wrap">
+            <button class="icon-btn" id="notif-btn" title="Notifications">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
+              <span class="notif-dot hidden" id="notif-badge">0</span>
+            </button>
+            <div class="notif-popover hidden" id="notif-popover">
+              <div class="notif-head">
+                <strong>Notifications</strong>
+                <button class="link-btn" id="notif-mark-read">Mark all read</button>
+              </div>
+              <div id="notif-list" class="notif-list"></div>
+            </div>
+          </div>
+          <div class="user-chip">
+            <div class="avatar" id="user-avatar">AD</div>
+            <div>
+              <div class="user-name" id="user-name">User</div>
+              <div class="user-role" id="user-role">Role</div>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <main class="content" id="main-content"></main>
+    </div>
+  </div>
+
+  <!-- MODAL / DRAWER CONTAINER -->
+  <div id="modal-backdrop" class="modal-backdrop hidden">
+    <div id="modal-box" class="modal-box">
+      <div class="modal-header">
+        <h3 id="modal-title">Modal</h3>
+        <button class="icon-btn" id="modal-close" aria-label="Close">✕</button>
+      </div>
+      <div id="modal-body" class="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- TOAST STACK -->
+  <div id="toast-stack" class="toast-stack"></div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,9 @@
+RUNWAY FRICTION INSPECTION REPORT
+Aerodrome: Chhatrapati Shivaji Maharaj International Airport (VABB)
+Project: LIC-BOM-2026-02
+Equipment: Calibrated CFME Mu-Meter (#CAL-CFME-882)
+Readings (Wet Surface, 65 km/h):
+  - Touchdown Zone (09): 0.64 (PASS >= 0.53)
+  - Midpoint:            0.61 (PASS >= 0.53)
+  - Rollout Zone (27):   0.66 (PASS >= 0.53)
+Cross-ref SAP Contract: SAP-PO-2026-5208.

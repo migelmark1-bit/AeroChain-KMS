@@ -1,0 +1,9 @@
+AIRPORT LICENSING SUBMISSION — AERODROME MANUAL REV 8.4
+Aerodrome: Indira Gandhi International Airport (VIDP)
+Project: LIC-DEL-2026-01
+Runway: 29/11 (4430m x 60m, CAT-III-B Precision Approach)
+Summary of Changes:
+1. Updated Low Visibility Procedures (LVP) activation checklist for RVR < 550m.
+2. Added dual UPS switchover protocol verified under SAP-PO-2026-4410.
+3. Confirmed RFFS Category 10 compliance and zero OLS infringements.
+4. Signed by Airport Licensing Officer, Northern Region.
